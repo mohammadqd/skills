@@ -16,7 +16,7 @@ Create a ticket for a new feature, bug fix, or improvement in the system.
 
 ## Guidelines
 
-- the name of ticket should be descriptive and follow the format `issue-<ticket-number>-<short-description>` and stored as a markdown file in the `tickets/` directory with md extension.
+- the name of ticket should be descriptive and follow the format `issue-<ticket-number>-<short-description>` and stored as a markdown file in the `tickets/` directory with md extension. if other tickets are using another prefix for example god- instead of issue- then use that prefix instead.
 - for ticket number in the ticket title try it to use the next available number in the sequence of tickets, if you are not sure about the next number, please ask the user to provide it.
 - for the ticket status start with BACKLOG unless user asks for a different status.
 - title of the ticket shoulb be exactly like its file name but short description could be more representative e.g. title: `issue-1-setup-phaser-project` and short description: `Set up the Issue Tracker Phaser project`.
